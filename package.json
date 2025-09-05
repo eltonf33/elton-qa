@@ -1,0 +1,17 @@
+{
+  "name": "desafio-automacao-de-testes",
+  "version": "1.0.0",
+  "description": "Para rodar o projeto após o download, basta rodar na raíz do projeto:",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@faker-js/faker": "^9.9.0",
+    "cypress": "^15.1.0",
+    "cypress-mochawesome-reporter": "^3.8.4"
+  }
+}
